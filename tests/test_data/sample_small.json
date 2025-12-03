@@ -1,0 +1,96 @@
+[
+    {
+      "timestamp": "2025-01-15T10:00:00Z",
+      "endpoint": "/api/users",
+      "method": "GET",
+      "response_time_ms": 250,
+      "status_code": 200,
+      "user_id": "user_1",
+      "response_size_bytes": 800
+    },
+    {
+      "timestamp": "2025-01-15T10:00:01Z",
+      "endpoint": "/api/users",
+      "method": "GET",
+      "response_time_ms": 260,
+      "status_code": 200,
+      "user_id": "user_2",
+      "response_size_bytes": 900
+    },
+    {
+      "timestamp": "2025-01-15T10:00:02Z",
+      "endpoint": "/api/users",
+      "method": "GET",
+      "response_time_ms": 270,
+      "status_code": 200,
+      "user_id": "user_3",
+      "response_size_bytes": 950
+    },
+    {
+      "timestamp": "2025-01-15T10:00:03Z",
+      "endpoint": "/api/users",
+      "method": "GET",
+      "response_time_ms": 280,
+      "status_code": 200,
+      "user_id": "user_4",
+      "response_size_bytes": 1000
+    },
+    {
+      "timestamp": "2025-01-15T10:00:04Z",
+      "endpoint": "/api/users",
+      "method": "GET",
+      "response_time_ms": 290,
+      "status_code": 200,
+      "user_id": "user_5",
+      "response_size_bytes": 1100
+    },
+    {
+      "timestamp": "2025-01-15T10:00:05Z",
+      "endpoint": "/api/users",
+      "method": "GET",
+      "response_time_ms": 300,
+      "status_code": 200,
+      "user_id": "user_6",
+      "response_size_bytes": 1200
+    },
+  
+    {
+      "timestamp": "2025-01-15T10:00:06Z",
+      "endpoint": "/api/users",
+      "method": "GET",
+      "response_time_ms": 260,
+      "status_code": 200,
+      "user_id": "user_7",
+      "response_size_bytes": 900
+    },
+  
+    {
+      "timestamp": "2025-01-15T10:00:07Z",
+      "endpoint": "/api/users",
+      "method": "GET",
+      "response_time_ms": 270,
+      "status_code": 200,
+      "user_id": "user_8",
+      "response_size_bytes": 950
+    },
+  
+    {
+      "timestamp": "2025-01-15T10:00:08Z",
+      "endpoint": "/api/users",
+      "method": "GET",
+      "response_time_ms": 280,
+      "status_code": 200,
+      "user_id": "user_9",
+      "response_size_bytes": 980
+    },
+  
+    {
+      "timestamp": "2025-01-15T10:00:09Z",
+      "endpoint": "/api/users",
+      "method": "GET",
+      "response_time_ms": 275,
+      "status_code": 500,
+      "user_id": "user_error",
+      "response_size_bytes": 1000
+    }
+  ]
